@@ -30,7 +30,7 @@ using Pkg
 Pkg.add("L2ODC3")
 ```
 
-The example below also needs JuMP and Zygote: `Pkg.add(["JuMP", "Zygote"])`.
+The example below also uses L2OCore, JuMP and Zygote: `Pkg.add(["L2OCore", "JuMP", "Zygote"])`.
 
 ## Example
 
