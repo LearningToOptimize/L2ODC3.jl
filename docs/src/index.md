@@ -35,15 +35,13 @@ problems run on GPU arrays.
 
 ## Installation
 
-The registered LearningToOptimize 1.0.0 predates the `L2OCore` interface.
-Until `L2OCore` and L2ODC3 are registered, install `L2OCore` from the
-`lib/L2OCore` folder of LearningToOptimize.jl first, then this package (Julia
-1.10 or later):
+Install `L2OCore`, the shared interface of the LearningToOptimize packages,
+and L2ODC3 from the General registry (Julia 1.10 or later):
 
 ```julia
 using Pkg
-Pkg.add(url="https://github.com/LearningToOptimize/LearningToOptimize.jl", subdir="lib/L2OCore")
-Pkg.add(url="https://github.com/LearningToOptimize/L2ODC3.jl")
+Pkg.add("L2OCore")
+Pkg.add("L2ODC3")
 Pkg.add("JuMP")   # to write problems
 ```
 

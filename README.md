@@ -23,12 +23,11 @@ L2ODC3.jl trains neural-network proxies for parametric optimization problems wit
 L2ODC3 builds on `L2OCore`, the shared interface of the
 [LearningToOptimize](https://github.com/LearningToOptimize) ecosystem, which
 lives in the `lib/L2OCore` folder of LearningToOptimize.jl and is registered.
-L2ODC3 is not registered yet; install it from GitHub on any Julia version
-from 1.10:
+Install L2ODC3 from the General registry on any Julia version from 1.10:
 
 ```julia
 using Pkg
-Pkg.add(url="https://github.com/LearningToOptimize/L2ODC3.jl")
+Pkg.add("L2ODC3")
 ```
 
 The example below also needs JuMP and Zygote: `Pkg.add(["JuMP", "Zygote"])`.
