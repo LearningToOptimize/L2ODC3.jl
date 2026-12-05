@@ -18,5 +18,15 @@ L2ODC3 = {path = ".."}
 
 [compat]
 Documenter = "1"
+HiGHS = "1"
+JuMP = "1"
+L2OCore = "0.1"
+L2ODC3 = "0.1"
+LinearAlgebra = "1"
 Literate = "2"
 Lux = "1"
+MathOptInterface = "1"
+Optimisers = "0.4"
+Random = "1"
+Statistics = "1"
+Zygote = "0.7"
